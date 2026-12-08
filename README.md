@@ -2,29 +2,28 @@
 
 ## Inventory Manager Application
 
-**Author:** Daryl Spencer Rosenberry  
-**University:** Southern New Hampshire University
-
 ### Application Requirements and Goals
 
-The goal of this project was to develop an Android inventory management application for small businesses and warehouse employees. The application allows users to create an account, log in, add inventory items, update quantities, search records, and delete items. It also provides optional SMS alerts when an item's quantity reaches zero.
+The goal of my application was to provide users with a simple and effective way to manage their inventory. The application allows users to create an account, log in, add inventory items, update quantities, search for items, and remove items that are no longer needed. It also provides optional SMS notifications when an item reaches zero stock.
 
-### User Interface and User Needs
+### User-Centered Interface Design
 
-I designed the application with simplicity and ease of use in mind. The main screens include a login screen, an inventory grid, an item details screen, and an add/edit item screen. I focused on consistent navigation, readable layouts, and clearly labeled buttons so users could manage their inventory without unnecessary steps.
+The application required a login and registration screen, an inventory grid, an item details screen, and screens for adding and editing inventory items. I focused on keeping the interface organized, consistent, and easy to navigate. I incorporated clearly labeled buttons, search functionality, and quantity adjustment controls to make inventory management more efficient. These design choices were successful because users could perform common tasks without having to navigate through unnecessary screens.
 
-### Approach to Coding
+### Coding Approach
 
-I approached development by breaking the application into smaller components and building each feature individually. I used Java for the application logic, XML for the interface, and SQLite for persistent data storage. Separating the interface from the database operations made the code easier to organize and troubleshoot. I plan to continue using this approach in future software development projects.
+I developed the application using Java and XML in Android Studio, with SQLite for persistent data storage. I approached development incrementally by breaking the application into smaller components and implementing individual features before integrating them. Separating the user interface, database operations, authentication, and notification functionality made the code easier to maintain and troubleshoot. This approach can be applied to future projects by making larger development tasks more manageable.
 
-### Testing Application Functionality
+### Testing and Functionality
 
-Testing was an important part of development because a visually appealing application is not necessarily a functional one. My testing approach focused on login functionality, account creation, inventory operations, data persistence, and permission handling. Using the Android emulator helped me understand how users would interact with the application and identify areas that needed improvement.
+I tested the application using Android Studio emulators. My testing included account creation, login, adding and deleting inventory items, updating quantities, data persistence, and account-specific inventory access. I also used two emulators to verify SMS delivery when an item's quantity reached zero.
 
-### Overcoming Challenges
+Testing revealed the importance of handling Android permissions correctly and ensuring that SMS notifications were triggered only when the inventory quantity transitioned to zero. I also verified that inventory management remained functional when SMS permissions were denied. This process helped identify potential issues that could otherwise negatively affect the user experience.
 
-One of the more challenging aspects of this project was connecting the user interface to the database while ensuring that inventory changes were properly saved and displayed. Handling SMS permissions also required additional consideration because users who deny permission must still be able to use the application. These challenges helped me better understand the importance of handling different user scenarios.
+### Innovation and Overcoming Challenges
 
-### Demonstrating My Skills
+One of the biggest challenges I encountered was implementing and testing SMS notifications. I had to troubleshoot permission settings, configure two Android emulators, and verify that notifications were delivered under the correct conditions. Working through these challenges improved my understanding of Android permissions, event-driven programming, and the importance of testing different user scenarios.
 
-I believe the inventory management functionality best demonstrates the skills I developed throughout this course. Bringing together user authentication, database management, interactive screens, and inventory alerts allowed me to apply several programming concepts within a single application. This project gave me a better understanding of the mobile application development process, from initial planning and interface design to implementation and launch preparation.
+### Demonstration of Knowledge and Skills
+
+I believe I was particularly successful in implementing the SQLite database and connecting it to the application's inventory management features. Creating persistent, account-specific inventory records allowed me to demonstrate my understanding of database integration, user authentication, and mobile application development. This project helped me understand how individual components work together to create a functional application and gave me valuable experience that I can apply to future mobile development projects.
